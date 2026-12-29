@@ -30,7 +30,7 @@ The H-bridge motor driver is an integrated circuit that is used to control the d
 The battery is a source of power for the system. The battery provides power to the microcontroller, the light sensor, the DC motor, and the H-bridge motor driver. The battery is typically a 9-volt battery.
 The electrical design of the mechatronics system is based on the use of a microcontroller, a light sensor, a DC motor, an H-bridge motor driver, and a battery. The microcontroller is used to control the operation of the system, the light sensor r is used to detect the amount of light, the DC motor is used to move the system, the H-bridge motor driver is used to control the direction of rotation and speed of the DC motor, and the battery provides power to the system.
 
-<img width="900" height="1000" alt="IMG_1964" src="https://github.com/user-attachments/assets/23b56b53-da1d-4e82-9ab6-82d78a7040a8" />
+<img width="400" height="500" alt="IMG_1964" src="https://github.com/user-attachments/assets/23b56b53-da1d-4e82-9ab6-82d78a7040a8" />
 
 <img width="941" height="354" alt="image" src="https://github.com/user-attachments/assets/6b24dc2b-1c0f-453f-a645-8924eee83905" />
-<img width="3024" height="4032" alt="IMG_2058" src="https://github.com/user-attachments/assets/25492a89-565a-4852-97b0-31c1ca792aee" />
+<img width="400" height="500" alt="IMG_2058" src="https://github.com/user-attachments/assets/25492a89-565a-4852-97b0-31c1ca792aee" />
